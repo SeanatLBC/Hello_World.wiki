@@ -1,4 +1,4 @@
-IBM Food Trust
+## IBM Food Trust
 
 * IBM Food Trust - Developers Wiki https://github.com/IBM/IFT-Developer-Zone/wiki
 
